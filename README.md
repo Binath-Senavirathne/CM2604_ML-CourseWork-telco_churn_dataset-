@@ -1,1 +1,1 @@
-# CM-2604---ML-CourseWork-telco_churn_dataset-
+# CM 2604 - Machiene Learning(ML) - CourseWork
