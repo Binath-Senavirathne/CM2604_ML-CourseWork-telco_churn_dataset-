@@ -1,0 +1,4 @@
+model,best_cv_f1,best_parameters
+Logistic Regression,0.6294582040225383,"{'model__C': 0.1, 'model__class_weight': 'balanced', 'model__solver': 'lbfgs'}"
+Random Forest,0.6223653349534544,"{'model__class_weight': 'balanced', 'model__max_depth': 15, 'model__min_samples_leaf': 2, 'model__min_samples_split': 5, 'model__n_estimators': 300}"
+KNN,0.5854520357791884,"{'model__n_neighbors': 15, 'model__p': 1, 'model__weights': 'uniform'}"
